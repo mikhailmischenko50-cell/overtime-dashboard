@@ -1,0 +1,76 @@
+.earners-card {
+  background: #fff;
+  border-radius: 6px;
+  padding: 16px 20px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+.earners-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 12px;
+}
+
+.earners-table-wrapper {
+  overflow-x: auto;
+}
+
+.earners-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+.earners-th {
+  padding: 8px 10px;
+  text-align: left;
+  font-weight: 600;
+  color: #555;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  cursor: pointer;
+  white-space: nowrap;
+  border-bottom: 2px solid #e0e0e0;
+  user-select: none;
+}
+
+.earners-th:hover {
+  background: #f7f9fc;
+}
+
+.earners-th.sorted {
+  color: #1565c0;
+}
+
+.sort-icon {
+  font-size: 10px;
+  opacity: 0.6;
+}
+
+.earners-table td {
+  padding: 7px 10px;
+  color: #444;
+  border-bottom: 1px solid #f0f0f0;
+  white-space: nowrap;
+}
+
+.row-even {
+  background: #fff;
+}
+
+.row-odd {
+  background: #fafafa;
+}
+
+.earners-table tr:hover td {
+  background: #f0f4ff;
+}
+
+.num-cell {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  font-weight: 500;
+  color: #1565c0;
+}

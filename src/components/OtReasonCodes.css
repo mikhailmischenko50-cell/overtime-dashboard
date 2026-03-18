@@ -1,0 +1,60 @@
+.reason-card {
+  background: #fff;
+  border-radius: 6px;
+  padding: 16px 20px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+.reason-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.reason-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+}
+
+.reason-actions {
+  display: flex;
+  gap: 6px;
+}
+
+.reason-btn {
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background: #fff;
+  padding: 3px 10px;
+  font-size: 12px;
+  color: #555;
+  cursor: pointer;
+}
+
+.reason-btn:hover {
+  background: #f5f5f5;
+}
+
+.reason-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: #555;
+}
+
+.legend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  flex-shrink: 0;
+}
